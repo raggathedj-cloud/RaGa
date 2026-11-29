@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261129-185746-zszb",
+      "title": "I Ragga I",
+      "commanders": [
+        "I Ragga I"
+      ],
+      "guild": {
+        "id": "3D94FC8B-AF59-47FC-AC71-640C3400D5BB",
+        "name": "Raggas Little Muffins",
+        "tag": "RaGa"
+      },
+      "dateStart": "2026-11-29T17:57:46.000Z",
+      "dateEnd": "2026-11-29T21:49:30.401Z",
+      "dateLabel": "11/29/2026, 6:57:46 PM - 11/29/2026, 10:49:30 PM",
+      "url": "https://raggathedj-cloud.github.io/RaGa/?report=20261129-185746-zszb",
+      "publishedBy": "raggathedj-cloud",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 33,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 10,
+        "avgEnemySize": 16
+      }
+    },
+    {
       "id": "20261127-231914-ttq5",
       "title": "Original Ragamuffin",
       "commanders": [
