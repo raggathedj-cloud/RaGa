@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261130-223432-0ab2",
+      "title": "I Ragga I",
+      "commanders": [
+        "I Ragga I"
+      ],
+      "guild": {
+        "id": "3D94FC8B-AF59-47FC-AC71-640C3400D5BB",
+        "name": "Raggas Little Muffins",
+        "tag": "RaGa"
+      },
+      "dateStart": "2026-11-30T21:34:32.000Z",
+      "dateEnd": "2026-11-30T21:50:55.185Z",
+      "dateLabel": "11/30/2026, 10:34:32 PM - 11/30/2026, 10:50:55 PM",
+      "url": "https://raggathedj-cloud.github.io/RaGa/?report=20261130-223432-0ab2",
+      "publishedBy": "raggathedj-cloud",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 5,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 13,
+        "avgEnemySize": 39
+      }
+    },
+    {
       "id": "20261129-185746-zszb",
       "title": "I Ragga I",
       "commanders": [
