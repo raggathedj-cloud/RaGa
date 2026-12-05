@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261204-235359-r4ra",
+      "title": "Draíochta Rí, Original Ragamuffin",
+      "commanders": [
+        "Draíochta Rí",
+        "Original Ragamuffin"
+      ],
+      "guild": {
+        "id": "3D94FC8B-AF59-47FC-AC71-640C3400D5BB",
+        "name": "Raggas Little Muffins",
+        "tag": "RaGa"
+      },
+      "dateStart": "2026-12-04T22:53:59.000Z",
+      "dateEnd": "2026-12-05T02:56:25.692Z",
+      "dateLabel": "12/4/2026, 11:53:59 PM - 12/5/2026, 3:56:25 AM",
+      "url": "https://raggathedj-cloud.github.io/RaGa/?report=20261204-235359-r4ra",
+      "publishedBy": "raggathedj-cloud",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 45,
+            "color": "#64748b"
+          },
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 4,
+            "color": "#ffffff"
+          }
+        ],
+        "avgSquadSize": 17,
+        "avgEnemySize": 16
+      }
+    },
+    {
       "id": "20261203-222328-hzcj",
       "title": "I Ragga I, Original Ragamuffin",
       "commanders": [
