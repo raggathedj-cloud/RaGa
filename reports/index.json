@@ -5,9 +5,48 @@
   "glassSurfaces": false,
   "generator": {
     "app": "axibridge",
-    "version": "3.25.0"
+    "version": "3.35.0"
   },
   "entries": [
+    {
+      "id": "20261210-224422-sew8",
+      "title": "Original Ragamuffin",
+      "commanders": [
+        "Original Ragamuffin"
+      ],
+      "guild": {
+        "id": "3D94FC8B-AF59-47FC-AC71-640C3400D5BB",
+        "name": "Raggas Little Muffins",
+        "tag": "RaGa"
+      },
+      "dateStart": "2026-12-10T21:44:22.000Z",
+      "dateEnd": "2026-12-10T23:11:18.053Z",
+      "dateLabel": "12/10/2026, 10:44:22 PM - 12/11/2026, 12:11:18 AM",
+      "url": "https://raggathedj-cloud.github.io/RaGa/?report=20261210-224422-sew8",
+      "publishedBy": "raggathedj-cloud",
+      "summary": {
+        "borderlandsPct": 0.22857142857142856,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 27,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 5,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 3,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 20,
+        "avgEnemySize": 23
+      }
+    },
     {
       "id": "20261206-171512-aetb",
       "title": "I Ragga I, Original Ragamuffin",
