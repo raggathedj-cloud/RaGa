@@ -9,6 +9,50 @@
   },
   "entries": [
     {
+      "id": "20261226-222358-q3sk",
+      "title": "Captain Cormac Xll",
+      "commanders": [
+        "Captain Cormac Xll"
+      ],
+      "guild": {
+        "id": "E33B6E88-1E8B-4E55-97F6-192DFBDA1F92",
+        "name": "The Nut Crackers",
+        "tag": "NUTS"
+      },
+      "dateStart": "2026-12-26T21:23:58.000Z",
+      "dateEnd": "2026-12-26T22:23:55.989Z",
+      "dateLabel": "12/26/2026, 10:23:58 PM - 12/26/2026, 11:23:55 PM",
+      "url": "https://raggathedj-cloud.github.io/RaGa/?report=20261226-222358-q3sk",
+      "publishedBy": "raggathedj-cloud",
+      "summary": {
+        "borderlandsPct": 0.26229508196721313,
+        "mapSlices": [
+          {
+            "name": "Eternal Battlegrounds",
+            "value": 45,
+            "color": "#ffffff"
+          },
+          {
+            "name": "Blue Borderlands",
+            "value": 7,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 7,
+            "color": "#ef4444"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 2,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 25,
+        "avgEnemySize": 23
+      }
+    },
+    {
       "id": "20261226-222358-2hqb",
       "title": "Captain Cormac Xll",
       "commanders": [
