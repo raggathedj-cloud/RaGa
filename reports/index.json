@@ -9,6 +9,45 @@
   },
   "entries": [
     {
+      "id": "20261227-190754-e35j",
+      "title": "Original Ragamuffin",
+      "commanders": [
+        "Original Ragamuffin"
+      ],
+      "guild": {
+        "id": "3D94FC8B-AF59-47FC-AC71-640C3400D5BB",
+        "name": "Raggas Little Muffins",
+        "tag": "RaGa"
+      },
+      "dateStart": "2026-12-27T18:07:54.000Z",
+      "dateEnd": "2026-12-27T19:09:32.207Z",
+      "dateLabel": "12/27/2026, 7:07:54 PM - 12/27/2026, 8:09:32 PM",
+      "url": "https://raggathedj-cloud.github.io/RaGa/?report=20261227-190754-e35j",
+      "publishedBy": "raggathedj-cloud",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 11,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 10,
+            "color": "#22c55e"
+          },
+          {
+            "name": "Red Borderlands",
+            "value": 6,
+            "color": "#ef4444"
+          }
+        ],
+        "avgSquadSize": 19,
+        "avgEnemySize": 28
+      }
+    },
+    {
       "id": "20261226-222358-q3sk",
       "title": "Captain Cormac Xll",
       "commanders": [
