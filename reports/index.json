@@ -9,6 +9,41 @@
   },
   "entries": [
     {
+      "id": "20261228-201858-nzrc",
+      "title": "Original Ragamuffin, Tremmie Storm",
+      "commanders": [
+        "Original Ragamuffin",
+        "Tremmie Storm"
+      ],
+      "guild": {
+        "id": "ECBC561A-7FD9-E411-A278-AC162DC0070D",
+        "name": "O U R S",
+        "tag": "OURS"
+      },
+      "dateStart": "2026-12-28T19:18:58.000Z",
+      "dateEnd": "2026-12-28T20:37:25.496Z",
+      "dateLabel": "12/28/2026, 8:18:58 PM - 12/28/2026, 9:37:25 PM",
+      "url": "https://raggathedj-cloud.github.io/RaGa/?report=20261228-201858-nzrc",
+      "publishedBy": "raggathedj-cloud",
+      "summary": {
+        "borderlandsPct": 1,
+        "mapSlices": [
+          {
+            "name": "Blue Borderlands",
+            "value": 6,
+            "color": "#3b82f6"
+          },
+          {
+            "name": "Green Borderlands",
+            "value": 5,
+            "color": "#22c55e"
+          }
+        ],
+        "avgSquadSize": 27,
+        "avgEnemySize": 29
+      }
+    },
+    {
       "id": "20261227-190754-lw16",
       "title": "Original Ragamuffin",
       "commanders": [
